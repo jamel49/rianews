@@ -1,0 +1,20 @@
+:root {
+    --primary-green: #2ecc71;
+    --dark-green: #27ae60;
+    --soft-purple: #a29bfe;
+}
+body { font-family: sans-serif; background-color: #f8fafc; display: flex; justify-content: center; padding: 20px; direction: rtl; }
+.card { width: 100%; max-width: 400px; background: white; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); overflow: hidden; }
+.header { background: linear-gradient(135deg, var(--primary-green), var(--dark-green)); color: white; padding: 25px; text-align: center; }
+.main-content { padding: 20px; }
+.section-title { color: var(--dark-green); border-right: 4px solid var(--primary-green); padding-right: 10px; }
+.main-image { width: 100%; border-radius: 10px; margin: 15px 0; }
+.info-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+.info-table th { background: var(--soft-purple); color: white; padding: 10px; }
+.info-table td { padding: 10px; border: 1px solid #eee; font-size: 13px; }
+.label { background: #f9f9f9; font-weight: bold; }
+.btn-container { text-align: center; margin-top: 20px; }
+.welcome-btn { background: var(--primary-green); color: white; border: none; padding: 12px 30px; border-radius: 50px; cursor: pointer; font-weight: bold; }
+.hidden-msg { display: none; margin-top: 10px; color: var(--dark-green); }
+.footer { background: #f9f9fb; padding: 15px; text-align: center; font-size: 12px; border-top: 1px solid #eee; }
+.tag { background: #eefdf5; color: #27ae60; padding: 3px 10px; border-radius: 15px; font-size: 10px; margin: 2px; display: inline-block; }
